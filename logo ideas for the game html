@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body{
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+background:#111;
+font-family:Arial;
+}
+.logo{
+font-size:40px;
+font-weight:bold;
+color:#00e5ff;
+border:3px solid #00e5ff;
+padding:20px 40px;
+border-radius:15px;
+box-shadow:0 0 20px #00e5ff;
+text-transform:uppercase;
+}
+</style>
+</head>
+<body>
+
+<div class="logo">Quantum Quest</div>
+
+</body>
+</html>
